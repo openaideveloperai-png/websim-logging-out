@@ -1,7 +1,7 @@
 // Auto-logout functionality
 window.addEventListener('DOMContentLoaded', () => {
     // Perform logout request
-    fetch('/auth/logout', {
+    fetch('https://websim.com/auth/logout', {
         method: 'POST',
         credentials: 'include',
         headers: {
