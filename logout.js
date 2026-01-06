@@ -1,13 +1,9 @@
 // Auto-logout functionality
 window.addEventListener('DOMContentLoaded', () => {
     // Perform logout request
-    fetch('/auth/logout', {
-        method: 'POST',
-        credentials: 'include',
-        headers: {
-            'Content-Type': 'application/x-www-form-urlencoded',
-        },
-        body: '' 
+    fetch('/auth/logout?v=1', {
+        method: 'GET',
+        credentials: 'include'
     })
     .then(response => {
         console.log('Logout response status:', response.status);
